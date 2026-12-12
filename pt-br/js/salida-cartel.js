@@ -1,8 +1,8 @@
-/* 1 dic 2026 · CARTEL DE SALIDA · The Haircut Map: kit a US$19 (en vez de $27) por 30 minutos.
+/* 1 dic 2026 · CARTEL DE SALIDA · The Haircut Map: kit a USR$ 47 (en vez de R$ 67) por 30 minutos.
    Plan: docs/factory/plan/2026-11-30-recupero-ventas-thm.md (T4). Modelado sobre el pre-downsell de Impultienda
    (informes/recuperacion-ventas-exit-intent-30nov.md): botón «atrás» → modal con el precio rebajado → el precio queda
    reservado 30 min y el checkout lo cobra así.
-   · Landing (data-lugar="landing"): solo «atrás», como el pre-downsell. «Sí» → va directo al checkout con el kit a $19.
+   · Landing (data-lugar="landing"): solo «atrás», como el pre-downsell. «Sí» → va directo al checkout con el kit a R$ 47.
    · Checkout (data-lugar="checkout"): «atrás» (celular) + mouse que sale por arriba (compu); «Sí» → el total baja ahí mismo.
    El precio NUNCA lo decide el navegador: /api/salida firma un token (una vez por persona, 30 min) y /api/checkout lo valida.
    A/B 50/50 por persona: el grupo lo decide el servidor; el grupo «a» nunca ve el cartel. */
@@ -36,19 +36,19 @@
 
   var html = '<div class="rec-box">' +
     '<span class="rec-tag">Oferta única</span>' +
-    '<h2 id="rec-titulo">Espere: leve o The Haircut Map por $19</h2>' +
-    '<p>Antes de sair: leve o kit completo (36 cortes e os 2 bônus) por $19 em vez de $27.</p>' +
-    '<div class="rec-precio"><s>$27</s>$19</div>' +
+    '<h2 id="rec-titulo">Espere: leve o The Haircut Map por R$ 47</h2>' +
+    '<p>Antes de sair: leve o kit completo (36 cortes e os 2 bônus) por R$ 47 em vez de R$ 67.</p>' +
+    '<div class="rec-precio"><s>R$ 67</s>R$ 47</div>' +
     '<p>Guardamos este preço para você pelos próximos <b>30 minutos</b>.</p>' +
-    '<button type="button" class="rec-si" id="rec-si">Sim, quero por $19</button>' +
+    '<button type="button" class="rec-si" id="rec-si">Sim, quero por R$ 47</button>' +
     '<button type="button" class="rec-no" id="rec-no">Não, obrigado, vou pagar o preço cheio</button>' +
     '<div class="rec-nota">Os mesmos arquivos, o mesmo acesso imediato. Oferta única.</div></div>';
 
-  /* 🌍 10 dic: precio por país (precios.js). En eu21 el kit lista a $21, no a $27: se corrige el «en vez de». El precio
-     del cartel ($19) y el cobro no cambian (los decide el servidor). Con escala «base» no se toca nada. */
+  /* 🌍 10 dic: precio por país (precios.js). En eu21 el kit lista a $21, no a R$ 67: se corrige el «en vez de». El precio
+     del cartel (R$ 47) y el cobro no cambian (los decide el servidor). Con escala «base» no se toca nada. */
   if (window.thmPrecios) window.thmPrecios(function (p, h) {
-    var b = h.fmt(p.base); html = html.split('$27').join(b);
-    if ($('rec-ov')) h.cambiar('#rec-ov', '$27', b);
+    var b = h.fmt(p.base); html = html.split('R$ 67').join(b);
+    if ($('rec-ov')) h.cambiar('#rec-ov', 'R$ 67', b);
   });
 
   function $(id) { return document.getElementById(id); }
@@ -69,7 +69,7 @@
     if (LUGAR !== 'checkout') return;
     if (!banda) {
       banda = document.createElement('div'); banda.className = 'rec-banda'; banda.setAttribute('role', 'status');
-      banda.innerHTML = '<span>🎉 <b>Seu preço de $19 foi aplicado</b> · expira em <span class="rec-t" aria-live="off"></span></span>' +
+      banda.innerHTML = '<span>🎉 <b>Seu preço de R$ 47 foi aplicado</b> · expira em <span class="rec-t" aria-live="off"></span></span>' +
         '<button type="button" class="rec-usar">Usar meu desconto</button>';
       document.body.appendChild(banda);
       banda.querySelector('.rec-usar').addEventListener('click', function () {
@@ -94,7 +94,7 @@
   function vencida() {
     if (!banda) return;
     banda.hidden = false; banda.classList.add('rec-fin');
-    banda.innerHTML = '<span>Seu preço de $19 expirou. Vale o preço normal.</span>';
+    banda.innerHTML = '<span>Seu preço de R$ 47 expirou. Vale o preço normal.</span>';
     document.body.style.paddingTop = banda.offsetHeight + 'px';
   }
   window.__recVencido = function () { clearInterval(reloj); vencida(); };
@@ -122,7 +122,7 @@
         if (r && r.ok && r.tok) {
           track('ExitOfferAccepted'); fin = r.exp;
           if (LUGAR === 'checkout' && window.__thmRec) { window.__thmRec.aplicar(r.tok); cerrar(); ponerBanda(); }
-          else irAlCheckout();          /* landing: el checkout lee el token vigente con «estado» y cobra $19 */
+          else irAlCheckout();          /* landing: el checkout lee el token vigente con «estado» y cobra R$ 47 */
         } else cerrar();
       });
     });
@@ -153,7 +153,7 @@
     montar();
     api('estado').then(function (r) {
       if (!r || !r.ok) return;
-      if (r.tok && r.exp) {          /* ya lo aceptó (acá o en la landing) y sigue vigente: el checkout cobra $19 */
+      if (r.tok && r.exp) {          /* ya lo aceptó (acá o en la landing) y sigue vigente: el checkout cobra R$ 47 */
         fin = r.exp;
         if (LUGAR === 'checkout') { var ap = function () { if (window.__thmRec) { window.__thmRec.aplicar(r.tok); ponerBanda(); } else setTimeout(ap, 100); }; ap(); }
         return;
