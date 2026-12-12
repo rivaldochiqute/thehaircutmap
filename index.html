@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Haircut Map</title>
+<link rel="alternate" hreflang="es" href="/es/">
+<link rel="alternate" hreflang="pt-BR" href="/pt-br/">
+<script>
+(function () {
+  var langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).join(',').toLowerCase();
+  var dest = /(^|,)pt/.test(langs) ? '/pt-br/' : '/es/';
+  location.replace(dest + location.search + location.hash);
+})();
+</script>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#FDF8F1;font:16px/1.5 system-ui,sans-serif;color:#3B1B39}a{color:#3B1B39;font-weight:700;margin:0 10px}</style>
+</head>
+<body>
+<p><a href="/es/">Español</a> · <a href="/pt-br/">Português (Brasil)</a></p>
+</body>
+</html>
