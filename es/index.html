@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="es"><head><!-- META_DOMAIN_VERIFICATION -->
+<!DOCTYPE html><html lang="es"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Haircut Map · 36 cortes en tendencia, paso a paso, para estilistas</title>
@@ -1215,118 +1215,7 @@ body{margin:0;background:#FDF8F1}
 #landing-mapa-visual footer{padding-bottom:80px}
 #landing-mapa-visual .haircut-reviews{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;align-items:flex-start;padding:12px 4px 20px}
 </style>
-<script async="" src="https://www.clarity.ms/tag/zbbum1atch"></script><script async="" src="js/fbevents.js"></script><script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
-document,'script','https://connect.facebook.net/en_US/fbevents.js');
-
-/* 🚨 autoConfig APAGADO ANTES del init. Con autoConfig encendido, la deteccion
-   heuristica de Meta dispara eventos inferidos —incluido Purchase— a partir de
-   textos de botones y URLs. Esos eventos NO llevan `event_id`, asi que NUNCA
-   deduplican contra los que manda el worker por CAPI: inflan el conteo de
-   conversiones. Nosotros tenemos los dos detonantes: una pagina /thank-you y
-   tres botones que dicen «Get Instant Access».
-
-   Copiado del competidor (biblical-world-3d.impultienda.ar, pixel
-   1452084040090132), que lleva el mismo comentario en su codigo.
-   Nosotros disparamos TODO explicitamente y con event_id compartido. */
-fbq('set','autoConfig',false,'1114290391503063');
-fbq('init','1114290391503063');fbq('track','PageView');fbq('track','ViewContent',{content_name:'The Haircut Map',currency:'USD',value:27});
-
-/* Atribucion: las UTM y el fbclid llegan en la URL del anuncio y hay que
-   conservarlos hasta el checkout.
-
-   🚨 EN localStorage, NO EN sessionStorage. Los anuncios de Meta abren en el
-   NAVEGADOR INTERNO de Facebook, que pierde sessionStorage entre vistas. La
-   primera venta en ingles de Fondamenti entro justamente por ahi (FB_IAB/FB4A).
-   Impultienda lo midio en su propio codigo: al quedarse sin la persistencia en
-   localStorage «las ventas sin UTM saltaron de 2% a 15%», y en otra medicion
-   «de 2,6% a 5,9%, mientras que las que la conservan siguen en ~1%».
-
-   🔑 Semantica LAST-TOUCH: si la URL trae alguna clave nueva, se reescribe el
-   set ENTERO y las que no vienen se borran — asi una visita nueva no hereda la
-   campana de la anterior. Expira a los 7 dias.
-
-   Las cookies _fbc/_fbp las pone el pixel solo. */
-window.EAK=(function(){
-  var K=['utm_source','utm_medium','utm_campaign','utm_content','utm_term',
-         'utm_id','fbclid'];
-  var LL='eak_attr', LE='eak_attr_exp', LC='eak_fb', DIAS=30*24*60*60*1000; /* 26 oct (Agus): 7 → 30 días para no perder el anuncio de quien vuelve más tarde */
-
-  /* 🚨 ARREGLADO el 24 sep 2026. Antes esto leia SOLO de localStorage: con el
-     almacenamiento bloqueado la venta entraba ciega aunque los parametros
-     estuvieran en la URL. Ahora son tres fuentes y ninguna depende de otra. */
-
-  function guardar(o){
-    try{ localStorage.setItem(LL,JSON.stringify(o));
-         localStorage.setItem(LE,String(Date.now()+DIAS)); }catch(e){}
-  }
-  function guardado(){
-    try{
-      var exp=parseInt(localStorage.getItem(LE)||'0',10);
-      if(exp && exp<Date.now()){ localStorage.removeItem(LL); localStorage.removeItem(LE); return {}; }
-      return JSON.parse(localStorage.getItem(LL)||'{}');
-    }catch(e){ return {}; }
-  }
-  /* 1) la URL de ESTA pagina — la unica fuente que no necesita almacenamiento */
-  function deLaUrl(){
-    var o={};
-    try{ var q=new URLSearchParams(location.search);
-         K.forEach(function(k){ var v=q.get(k); if(v) o[k]=v; }); }catch(e){}
-    return o;
-  }
-  var enUrl=deLaUrl();
-  if(Object.keys(enUrl).length) guardar(enUrl);
-
-  function cookie(n){
-    var m=document.cookie.match('(^|;)\\s*'+n+'\\s*=\\s*([^;]+)');
-    return m?m.pop():'';
-  }
-  /* 2) espejo de las cookies del pixel, porque fbevents.js carga async */
-  function espejarFb(){
-    var fbc=cookie('_fbc'), fbp=cookie('_fbp');
-    if(fbc||fbp){ try{ localStorage.setItem(LC,JSON.stringify({fbc:fbc,fbp:fbp})); }catch(e){} }
-    return {fbc:fbc,fbp:fbp};
-  }
-  function fbGuardado(){
-    try{ return JSON.parse(localStorage.getItem(LC)||'{}'); }catch(e){ return {}; }
-  }
-  espejarFb();
-  try{ setTimeout(espejarFb,1200); setTimeout(espejarFb,3000); }catch(e){}
-
-  return {
-    params:function(extra){
-      var url=deLaUrl(), ls=guardado(), g={}, fuente=[];
-      Object.keys(ls).forEach(function(k){ g[k]=ls[k]; });
-      if(Object.keys(ls).length) fuente.push('ls');
-      Object.keys(url).forEach(function(k){ g[k]=url[k]; });   /* la URL manda */
-      if(Object.keys(url).length) fuente.push('url');
-
-      var p=new URLSearchParams();
-      Object.keys(g).forEach(function(k){ if(g[k]) p.set(k,g[k]); });
-
-      var fb=espejarFb(), viejo=fbGuardado();
-      var fbc=fb.fbc||viejo.fbc||'', fbp=fb.fbp||viejo.fbp||'';
-      /* 3) si el pixel no puso _fbc pero tenemos el fbclid, se arma a mano
-            con el mismo formato de Meta: fb.1.<ts>.<fbclid> */
-      if(!fbc && g.fbclid) fbc='fb.1.'+Date.now()+'.'+g.fbclid;
-      if(fbc){ p.set('fbc',fbc); fuente.push('fbc'); }
-      if(fbp){ p.set('fbp',fbp); fuente.push('fbp'); }
-
-      /* 4) de donde salio, para poder diagnosticar la proxima venta ciega */
-      p.set('attr', fuente.length?fuente.join('+'):'none');
-      Object.keys(extra||{}).forEach(function(k){ p.set(k,extra[k]); });
-      return p.toString();
-    },
-    nuevoEventId:function(){
-      return 'ic_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,8);
-    }
-  };
-})();
-</script>
-<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zbbum1atch");</script></head>
+</head>
 <body>
 <div id="landing-mapa-visual">
 

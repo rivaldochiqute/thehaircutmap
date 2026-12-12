@@ -59,7 +59,7 @@
       .then(function (r) { return r.json(); }).catch(function () { return {}; });
   }
   function mmss(s) { s = Math.max(0, s); return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }
-  function track(ev) { try { if (window.fbq) window.fbq('trackCustom', ev, { lugar: LUGAR }); } catch (e) {} }
+  function track() {}   /* rastreio removido */
   function irAlCheckout() {
     var a = document.querySelector('a[href*="/checkout"]');
     location.href = a ? a.href : '/checkout' + location.search;
@@ -103,7 +103,7 @@
     if (mostrado || !disponible || window.__rdesc) return;
     if (LUGAR === 'checkout' && (!window.__thmRec || window.__thmRec.enCurso())) return;
     mostrado = true; marcar();
-    $('rec-ov').hidden = false; $('rec-si').focus(); track('ExitOfferShown'); api('visto');   /* 3 dic: medición A/B (solo cuenta, no cambia nada) */
+    $('rec-ov').hidden = false; $('rec-si').focus(); track('ExitOfferShown');
   }
   function cerrar() { $('rec-ov').hidden = true; }
 
