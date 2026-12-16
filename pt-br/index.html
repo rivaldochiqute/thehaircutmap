@@ -1223,91 +1223,159 @@ body{margin:0;background:#FDF8F1}
 <body>
 <div id="landing-mapa-visual">
 
-<div class="top-bar">⚡️ Oferta especial disponível só hoje · <span id="fecha-oferta">12 de dezembro de 2026</span></div>
+<style>
+#landing-mapa-visual .trust-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;font-size:12.5px;font-weight:600;color:var(--muted);margin:14px auto 0;max-width:520px}
+#landing-mapa-visual .trust-strip span{white-space:nowrap}
+#landing-mapa-visual .cta-micro{text-align:center;font-size:12.5px;font-weight:600;color:var(--muted);margin-top:10px}
+#landing-mapa-visual .dark-section .cta-micro{color:#D8C5D6}
+#landing-mapa-visual .preview-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:520px;margin:0 auto}
+#landing-mapa-visual .preview-grid img{width:100%;height:auto;display:block;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+#landing-mapa-visual .prose p{font-size:16px;line-height:1.65;color:var(--dark-gray);margin:0 0 14px}
+#landing-mapa-visual .prose p.lead{font-size:18px;font-weight:700;color:var(--primary)}
+#landing-mapa-visual .prose p.punch{font-weight:700;color:var(--primary)}
+#landing-mapa-visual .phone-wrap{display:flex;justify-content:center;margin:6px 0 22px}
+#landing-mapa-visual .phone-wrap img{width:62%;max-width:240px;height:auto;display:block;filter:drop-shadow(0 14px 24px rgba(0,0,0,.35))}
+#landing-mapa-visual .steps4{list-style:none;padding:0;margin:0 0 18px;counter-reset:s}
+#landing-mapa-visual .steps4 li{position:relative;padding:12px 14px 12px 52px;margin-bottom:10px;background:rgba(255,255,255,.07);border:1px solid rgba(227,190,114,.35);border-radius:12px;color:#EFE3EE;font-size:15px;line-height:1.5}
+#landing-mapa-visual .steps4 li:before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:#E3BE72;color:var(--primary);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+#landing-mapa-visual .steps4 li b{color:#fff}
+#landing-mapa-visual .dark-section .prose p{color:#E6D7E4}
+#landing-mapa-visual .dark-section .prose p.punch{color:#E3BE72}
+#landing-mapa-visual .pain{background:#fff;border:1px solid var(--border-soft);border-radius:16px;padding:18px 18px 16px;margin-bottom:14px;box-shadow:0 4px 14px rgba(59,27,57,.06)}
+#landing-mapa-visual .pain h4{font-family:'Playfair Display',serif;font-size:18px;color:var(--primary);margin:0 0 6px}
+#landing-mapa-visual .pain p{font-size:14.5px;line-height:1.55;color:var(--dark-gray);margin:0}
+#landing-mapa-visual .pain p.fix{margin-top:10px;padding-top:10px;border-top:1px dashed var(--border-soft);color:var(--primary);font-weight:600}
+#landing-mapa-visual .pain p.fix b{color:var(--pink)}
+#landing-mapa-visual .who-line{font-size:15px;line-height:1.6;color:var(--dark-gray);margin:22px 0 4px;text-align:center}
+#landing-mapa-visual .get-list{list-style:none;padding:0;margin:0 0 22px}
+#landing-mapa-visual .get-list li{position:relative;padding:12px 0 12px 30px;border-bottom:1px solid var(--border-soft);font-size:15px;line-height:1.5;color:var(--dark-gray)}
+#landing-mapa-visual .get-list li:before{content:"✓";position:absolute;left:4px;top:12px;color:var(--pink);font-weight:800}
+#landing-mapa-visual .get-list li b{color:var(--primary)}
+#landing-mapa-visual .cost-box{background:var(--cream);border-radius:16px;padding:18px;margin:0 0 22px}
+#landing-mapa-visual .cost-box h3{font-family:'Playfair Display',serif;font-size:20px;color:var(--primary);margin:0 0 8px}
+#landing-mapa-visual .cost-box p{font-size:14.5px;line-height:1.6;color:var(--dark-gray);margin:0 0 10px}
+#landing-mapa-visual .price-deadline{font-size:13.5px;font-weight:600;color:#D8C5D6;margin-top:12px;line-height:1.5}
+</style>
 
+<div class="top-bar">Preço de lançamento: R$ 32 até 31 de dezembro</div>
+
+<!-- 1. HEADLINE -->
 <section class="hero">
 <div class="container reveal is-visible">
-<span class="eyebrow center">O atlas visual de cortes para cabeleireiros</span>
-<h1>Pare de <span>perder clientes (e dinheiro)</span> por cortes que você não domina: 36 cortes em alta, cada um em uma única página</h1>
-<p class="subtext">Divisões, guia, elevação e 6 passos com fotos para cada corte. Consulte em 30 segundos no celular, ali mesmo na sua bancada, sem pausar o YouTube no meio do atendimento.</p>
-<div class="chips"><span>Pixie</span><span>Bixie</span><span>French bob</span><span>Lob</span><span>Shag</span><span>Wolf cut</span><span>Butterfly</span><span>Franja cortina</span><span>Cortes para cacheados</span><span>+27 outros</span></div>
+<span class="eyebrow center">O atlas visual de cortes para cabeleireiras e cabeleireiros</span>
+<h1>A cliente sentou, pediu um corte que você não faz há meses… <span>e você travou?</span></h1>
+<p class="subtext">Com o The Haircut Map, você abre o passo a passo no celular em 2 segundos e corta com a segurança de quem faz aquilo todo dia. 36 cortes em alta, um por página: divisões, elevação, ferramentas e 6 passos com fotos.</p>
 <div style="position: relative; max-width: 380px; margin: 0 auto 28px;">
   <img src="images/atlas.jpg" alt="O Mapa do Corte de Cabelo" class="hero-img-pulse" style="width:100%; height:auto; display:block;">
-  <div class="script-note-wrap" style="position: absolute; bottom: -14px; right: -10px; margin: 0; max-width: none;"><span class="script-note">Corte com confiança<span class="heart">♡</span></span></div>
 </div>
-<a href="#planos" class="cta-button" style="margin-top:30px">Ver o preço <span class="arrow">↓</span></a>
-<p style="font-size:13px;color:var(--muted);margin-top:10px">Pagamento único · Download imediato em PDF · Garantia de 30 dias</p>
+<a href="https://www.mentora.ao/produto/4ba99a45-6e68-494c-a4ef-c2ead0eb2d44" class="cta-button">Quero consultar qualquer corte em 2 segundos <span class="arrow">→</span></a>
+<div class="trust-strip"><span>✔ Pagamento único</span><span>✔ Acesso imediato no e-mail</span><span>✔ Funciona no celular, tablet ou impresso</span><span>✔ Garantia de 30 dias</span></div>
 </div>
 </section>
 
+<!-- 2. PRÉVIA -->
 <section class="dark-section" style="padding-top: 52px; padding-bottom: 52px;">
-<div class="container reveal is-visible" style="margin-bottom: 30px;">
-<h2 style="color: var(--white);">É assim que ficam os seus mapas de corte</h2>
-<p style="text-align: center; color: #D8C5D6; font-size: 15px; font-weight: 500; margin-bottom: 6px;">Abra o mapa do corte que você precisa e siga a sequência passo a passo, sem dúvidas.</p>
+<div class="container reveal is-visible">
+<h2 style="color: var(--white);">Veja como são as páginas por dentro</h2>
 <div class="section-divider on-dark"><span class="line"></span><span class="dot"></span><span class="line right"></span></div>
-</div>
-<div class="gallery-marquee reveal is-visible">
-<div class="gallery-track">
-<div class="gallery-item"><img src="images/g1.jpg" alt="The Haircut Map página 1" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g2.jpg" alt="The Haircut Map página 2" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g3.jpg" alt="The Haircut Map página 3" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g4.jpg" alt="The Haircut Map página 4" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g5.jpg" alt="The Haircut Map página 5" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g6.jpg" alt="The Haircut Map página 6" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g7.jpg" alt="The Haircut Map página 7" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g8.jpg" alt="The Haircut Map página 8" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g9.jpg" alt="The Haircut Map página 9" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g10.jpg" alt="The Haircut Map página 10" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div>
-<!-- duplicado exacto: loop continuo -->
-<div class="gallery-item"><img src="images/g1.jpg" alt="The Haircut Map página 1" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g2.jpg" alt="The Haircut Map página 2" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g3.jpg" alt="The Haircut Map página 3" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g4.jpg" alt="The Haircut Map página 4" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g5.jpg" alt="The Haircut Map página 5" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g6.jpg" alt="The Haircut Map página 6" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g7.jpg" alt="The Haircut Map página 7" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g8.jpg" alt="The Haircut Map página 8" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g9.jpg" alt="The Haircut Map página 9" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div><div class="gallery-item"><img src="images/g10.jpg" alt="The Haircut Map página 10" style="width:170px; height:240px; object-fit:cover; display:block;" loading="lazy"></div>
+<div class="preview-grid">
+<img src="images/g1.jpg" alt="Página do Pixie Clássico" loading="lazy">
+<img src="images/g5.jpg" alt="Página do Bob Francês" loading="lazy">
+<img src="images/g6.jpg" alt="Página da Franja Cortina" loading="lazy">
+<img src="images/g2.jpg" alt="Página do Corte Borboleta" loading="lazy">
 </div>
 </div>
 </section>
 
-
+<!-- 3. INTRODUÇÃO E PROMESSA -->
 <section class="sec-bloom-white">
 <div class="container reveal">
-<span class="eyebrow center">Dentro de cada página</span>
-<h2>Uma página = o corte inteiro</h2>
+<h2>Você sabe cortar. O problema é o corte que você não faz toda semana.</h2>
 <div class="section-divider"><span class="line"></span><span class="dot"></span><span class="line right"></span></div>
-<div class="anat"><img src="images/inside-1.jpg" alt="Página do Pixie clássico do Mapa do Corte de Cabelo" loading="lazy">
+<div class="prose">
+<p>Você conhece a cena. A cliente senta, mostra uma foto no celular e pede um corte que você fez duas vezes na vida. Você sorri, diz "claro", pega a tesoura… e por dentro começa a revisar tudo. Qual era a divisão? Que elevação eu usei da última vez? Começo pela nuca ou pela frente?</p>
+<p>Não é falta de talento. É falta de repetição. Ninguém faz 36 cortes diferentes toda semana, e a memória falha justamente quando a cliente está olhando pelo espelho.</p>
+<p>O vídeo que você salvou não aparece. O tutorial tem 22 minutos e você precisa de uma resposta em 5 segundos. E pausar o atendimento para pesquisar no YouTube na frente da cliente não é uma opção.</p>
+<p class="punch">Foi para esse momento que o The Haircut Map foi criado.</p>
+<p>Ele não é um curso para assistir no fim de semana. É uma ferramenta de bancada: um mapa visual de 36 cortes em alta, um por página, para você consultar no meio do atendimento e seguir com firmeza.</p>
+<p class="lead">Em cada página você encontra, num olhar só:</p>
+</div>
+<div class="anat"><img src="images/inside-1.jpg" alt="Página do Pixie clássico" loading="lazy">
 <span class="pin" style="left:5%;top:5%">1</span><span class="pin" style="left:38.5%;top:19.5%">2</span><span class="pin" style="left:38.5%;top:29%">3</span><span class="pin" style="left:3%;top:40%">4</span></div>
 <div class="legend">
-<div><b class="n">1</b><span><b>O resultado final.</b> Para você e sua cliente combinarem o objetivo antes de começar.</span></div>
-<div><b class="n">2</b><span><b>Divisões e guia.</b> Onde repartir e qual comprimento cada divisão segue.</span></div>
-<div><b class="n">3</b><span><b>Elevação e ferramentas.</b> O ângulo que cria o formato: o motivo nº 1 de um corte ficar pesado.</span></div>
-<div><b class="n">4</b><span><b>6 passos com fotos.</b> Onde vão suas mãos e a tesoura, em ordem.</span></div>
+<div><b class="n">1</b><span><b>O resultado final</b>, para confirmar com a cliente que é aquilo mesmo que ela quer</span></div>
+<div><b class="n">2</b><span><b>As divisões e o guia</b>, para saber exatamente por onde começar</span></div>
+<div><b class="n">3</b><span><b>A elevação e as ferramentas</b>, para não errar o ângulo nem a tesoura</span></div>
+<div><b class="n">4</b><span><b>6 passos com fotos</b>, para seguir do primeiro ao último corte sem adivinhar</span></div>
 </div>
+<div class="prose" style="margin-top:22px">
+<p class="punch">A promessa é simples: você nunca mais vai depender da memória na frente da cliente.</p>
+<p>Bateu a dúvida, abriu a página, conferiu o passo e voltou a cortar. A cliente nem percebe. Ela só vê um profissional seguro.</p>
 </div>
-</section>
-<section class="sec-bloom-white">
-<svg class="flourish top-right" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 60C30 60 30 20 60 20C80 20 85 40 95 35" stroke="#C9962C" stroke-width="1.5" stroke-linecap="round"></path><circle cx="95" cy="35" r="2.5" fill="#C9962C"></circle><circle cx="60" cy="20" r="2" fill="#C9962C"></circle></svg>
-<div class="container reveal">
-<h2>No fundo, você já sabe…</h2>
-<div class="section-divider"><span class="line"></span><span class="dot"></span><span class="line right"></span></div>
-<div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary-light)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></div><div class="feature-text"><h4>O corte que você quase nunca faz</h4><p>Uma cliente pede um corte que você não faz toda semana e bate aquele frio na barriga.</p></div></div>
-
-<div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary-light)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><circle cx="12" cy="12" r="9"></circle><path d="M10 8.5v7l6-3.5-6-3.5Z" fill="var(--secondary-light)" stroke="none"></path></svg></div><div class="feature-text"><h4>O vídeo que você não encontra</h4><p>Você lembra de um vídeo que viu meses atrás, mas não do minuto em que explicavam o guia.</p></div></div>
-
-<div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary-light)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><line x1="20" y1="4" x2="8.12" y2="15.88"></line><line x1="14.47" y1="14.48" x2="20" y2="20"></line><line x1="8.12" y1="8.12" x2="12" y2="12"></line></svg></div><div class="feature-text"><h4>A dúvida no meio do corte</h4><p>Seja você estudante ou já atendendo no salão, começa a cortar sem ter certeza da direção e acaba corrigindo no caminho.</p></div></div>
-
-<div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary-light)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><path d="m12 4 8 4-8 4-8-4 8-4Z"></path><path d="m4 13 8 4 8-4"></path></svg></div><div class="feature-text"><h4>Sempre os mesmos cortes</h4><p>Você continua oferecendo os mesmos três ou quatro cortes porque são os únicos que sabe de cor.</p></div></div>
-
-<div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary-light)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></div><div class="feature-text"><h4>A dúvida depois do atendimento</h4><p>Quando a cliente vai embora, você se pergunta se o ângulo estava certo ou se deixou peso onde não devia.</p></div></div>
-
+<a href="https://www.mentora.ao/produto/4ba99a45-6e68-494c-a4ef-c2ead0eb2d44" class="cta-button">Quero cortar com segurança hoje mesmo <span class="arrow">→</span></a>
+<p class="cta-micro">Acesso imediato · Pagamento único · Garantia de 30 dias</p>
 </div>
 </section>
 
+<!-- 4. ACESSO PELO CELULAR -->
 <section class="dark-section">
 <div class="container reveal">
-<span class="eyebrow center on-dark">Com o The Haircut Map</span>
-<h2>O que você vai conquistar?</h2>
+<span class="eyebrow center on-dark">O diferencial</span>
+<h2 style="color:var(--white)">Consulte em 2 segundos. Com a cliente na cadeira.</h2>
 <div class="section-divider on-dark"><span class="line"></span><span class="dot"></span><span class="line right"></span></div>
-<div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary-light)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><path d="M20 6 9 17l-5-5"></path></svg></div><div class="feature-text"><h4>Confiança de verdade</h4><p>Você vai executar os cortes com segurança, sem depender da memória.</p></div></div>
-
-<div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary-light)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z" fill="var(--secondary-light)" stroke="none"></path></svg></div><div class="feature-text"><h4>Respostas em segundos</h4><p>Você vai conferir o ângulo e a direção em segundos, mesmo no meio do atendimento.</p></div></div>
-
-<div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary-light)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"></path><path d="M21 3v5h-5"></path><path d="M21 12a9 9 0 0 1-15 6.7L3 16"></path><path d="M3 21v-5h5"></path></svg></div><div class="feature-text"><h4>Menos correções</h4><p>Você vai reduzir os retoques causados por direção errada ou peso mal distribuído.</p></div></div>
-
-<div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary-light)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><path d="m15 4 1 2 2 1-2 1-1 2-1-2-2-1 2-1 1-2Z" fill="var(--secondary-light)"></path><path d="M4 20 16 8"></path><path d="m5 8 .8 1.6L7.4 10 5.8 10.8 5 12.4 4.2 10.8 2.6 10 4.2 9.2 5 8Z" fill="var(--secondary-light)"></path></svg></div><div class="feature-text"><h4>Mais variedade</h4><p>Você vai oferecer mais cortes às suas clientes sem medo de errar.</p></div></div>
-
-<div class="feature-card"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--secondary-light)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="17" height="17"><path d="M6 3h12"></path><path d="M6 21h12"></path><path d="M6 3c0 5 12 5 12 9s-12 4-12 9"></path><path d="M18 3c0 5-12 5-12 9s12 4 12 9"></path></svg></div><div class="feature-text"><h4>Tempo economizado</h4><p>Você vai economizar o tempo que hoje perde procurando vídeos longos.</p></div></div>
-
+<div class="phone-wrap"><img src="images/celular.jpg" alt="Página do mapa aberta no celular" loading="lazy"></div>
+<div class="prose">
+<p>Um livro na gaveta não ajuda no meio do corte. Um vídeo de 20 minutos também não. Por isso cada uma das 36 páginas do The Haircut Map também vem como imagem pronta para o seu celular.</p>
+<p class="punch">Você salva na galeria uma vez. Depois, é só abrir:</p>
+</div>
+<ol class="steps4">
+<li><b>Bateu a dúvida.</b> A cliente pediu um Bob graduado e você não lembra a elevação da nuca.</li>
+<li><b>Abriu a galeria.</b> Sem internet, sem login, sem procurar vídeo.</li>
+<li><b>Conferiu o passo.</b> Divisão, ângulo e ferramenta estão na tela, com foto.</li>
+<li><b>Voltou a cortar.</b> Tudo isso no tempo de quem confere a hora no celular.</li>
+</ol>
+<div class="prose">
+<p>A cliente não vê um profissional perdido procurando tutorial. Ela vê alguém que conferiu um detalhe e seguiu com confiança.</p>
+<p>Funciona sem internet, porque as imagens ficam salvas no seu aparelho. Funciona com a mão ocupada, porque uma página mostra tudo, sem rolar. Funciona em qualquer celular, Android ou iPhone.</p>
+</div>
+<a href="https://www.mentora.ao/produto/4ba99a45-6e68-494c-a4ef-c2ead0eb2d44" class="cta-button">Quero o mapa no meu celular agora <span class="arrow">→</span></a>
+<p class="cta-micro">Acesso imediato · Pagamento único · Garantia de 30 dias</p>
 </div>
 </section>
 
+<!-- 5. BENEFÍCIOS: DA DOR À SOLUÇÃO -->
+<section class="sec-bloom-white">
+<div class="container reveal">
+<h2>Se você já passou por alguma destas situações, o mapa foi feito para você.</h2>
+<div class="section-divider"><span class="line"></span><span class="dot"></span><span class="line right"></span></div>
+<div class="pain"><h4>"Esse corte eu fiz uma vez, há meses."</h4><p>A cliente pede um Hush cut e a sua memória dá branco.</p><p class="fix"><b>→ Com o mapa:</b> você abre a página do Hush cut e vê a divisão, a elevação e os 6 passos. Você corta como se tivesse feito ontem.</p></div>
+<div class="pain"><h4>"Cadê aquele vídeo que eu salvei?"</h4><p>Você perde minutos rolando a galeria e o Instagram enquanto a cliente espera.</p><p class="fix"><b>→ Com o mapa:</b> 36 cortes organizados em curtos, médios, longos e técnicas. Você acha o que precisa em segundos.</p></div>
+<div class="pain"><h4>"Será que essa elevação está certa?"</h4><p>A dúvida no meio do corte tira a firmeza da mão, e a cliente sente.</p><p class="fix"><b>→ Com o mapa:</b> elevação e ferramentas indicadas em cada página. Você confere e segue sem hesitar.</p></div>
+<div class="pain"><h4>"A cliente voltou pedindo para arrumar."</h4><p>Um corte refeito custa tempo, desconto e, às vezes, a cliente.</p><p class="fix"><b>→ Com o mapa:</b> você segue a ordem certa desde o início. E o bônus Guia de Correções mostra como consertar os 6 erros mais comuns, caso algo saia do lugar.</p></div>
+<div class="pain"><h4>"Eu sempre acabo fazendo os mesmos cortes."</h4><p>Por insegurança, você empurra a cliente para o corte que domina. Ela percebe e procura outro salão para o corte da moda.</p><p class="fix"><b>→ Com o mapa:</b> Wolf cut, Butterfly, Octopus, Bixie. Você diz "sim" para o que está em alta e para de perder clientes para a concorrência.</p></div>
+<div class="pain"><h4>"Fiquei na dúvida depois que ela foi embora."</h4><p>Você passa o resto do dia pensando se fez do jeito certo.</p><p class="fix"><b>→ Com o mapa:</b> você revisa a página depois do atendimento e aprende com cada corte. A segurança cresce a cada cliente.</p></div>
+</div>
+</section>
 
+<!-- 6. COMPARAÇÃO + PARA QUEM É -->
+<section class="sec-bloom-rose">
+<div class="container reveal">
+<h2>Por que não assistir só ao YouTube?</h2>
+<div class="section-divider"><span class="line"></span><span class="dot"></span><span class="line right"></span></div>
+<table class="vs"><tbody><tr><th>Na hora do atendimento</th><th class="them">Vídeo no YouTube</th><th class="us">The Haircut Map</th></tr>
+<tr><td>Achar o passo que você esqueceu</td><td>Voltar e avançar um vídeo de 20 minutos</td><td class="us">Um olhar na página</td></tr>
+<tr><td>Consultar com a cliente na cadeira</td><td>Som, anúncios e tela pequena</td><td class="us">Imagem salva no celular, sem internet</td></tr>
+<tr><td>Ver divisão e elevação</td><td>Depende de quem gravou</td><td class="us">Indicadas em todas as páginas</td></tr>
+<tr><td>Encontrar o corte certo</td><td>Busca, algoritmo e vídeos repetidos</td><td class="us">36 cortes em 4 partes organizadas</td></tr>
+<tr><td>Corrigir um erro</td><td>Procurar outro vídeo</td><td class="us">Guia de Correções incluído</td></tr>
+</tbody></table>
+<p class="who-line"><b>Para quem é:</b> estudantes que querem chegar ao salão com base sólida, cabeleireiras e cabeleireiros que querem dizer "sim" para qualquer pedido, e donos de salão que querem padronizar o atendimento da equipe.</p>
+<a href="https://www.mentora.ao/produto/4ba99a45-6e68-494c-a4ef-c2ead0eb2d44" class="cta-button" style="margin-top:18px">Quero dizer "sim" para qualquer corte <span class="arrow">→</span></a>
+<p class="cta-micro">Acesso imediato · Pagamento único · Garantia de 30 dias</p>
+</div>
+</section>
+
+<!-- 7. LISTA DOS 36 CORTES -->
 <section class="dark-section">
 <div class="container reveal">
 <span class="eyebrow center on-dark">O que tem dentro</span>
@@ -1317,92 +1385,32 @@ body{margin:0;background:#FDF8F1}
 </div>
 </section>
 
-<section class="sec-bloom-white">
+<!-- 9. OFERTA, PREÇO E GARANTIA -->
+<section id="planos" class="sec-bloom-white">
 <div class="container reveal">
-<h2>Por que não assistir só ao YouTube?</h2>
+<h2>Tudo o que você recebe hoje</h2>
 <div class="section-divider"><span class="line"></span><span class="dot"></span><span class="line right"></span></div>
-<table class="vs"><tbody><tr><th></th><th class="them">Vídeos tutoriais</th><th class="us">The Haircut Map</th></tr>
-<tr><td>Achar o passo que você esqueceu</td><td>5–20 min avançando o vídeo</td><td class="us">30 segundos</td></tr>
-<tr><td>Usar com a cliente esperando</td><td>Constrangedor</td><td class="us">Uma olhada no celular</td></tr>
-<tr><td>Divisões, guia e elevação</td><td>Às vezes mencionados</td><td class="us">Escritos em cada página</td></tr>
-<tr><td>Cortes em alta em um só lugar</td><td>Espalhados em vários canais</td><td class="us">36, organizados por comprimento</td></tr>
-<tr><td>Consertar um corte que deu errado</td><td>Difícil de achar</td><td class="us">Guia de correções incluído</td></tr>
-</tbody></table>
+<img src="images/bundle.jpg" alt="O Mapa do Corte de Cabelo - pacote completo" style="width:100%; height:auto; display:block; margin-bottom: 18px;">
+<ul class="get-list">
+<li><b>The Haircut Map completo:</b> 36 cortes em alta, um por página, com resultado final, divisões, elevação, ferramentas e 6 passos com fotos</li>
+<li><b>Edição para Celular:</b> todas as 36 páginas em imagem pronta para consultar com a cliente na cadeira, mesmo sem internet</li>
+<li><b>Bônus — Guia de Correções:</b> os 6 erros mais comuns e como consertar cada um antes que a cliente perceba</li>
+</ul>
+<div class="cost-box">
+<h3>Quanto custa errar um corte?</h3>
+<p>Um corte refeito é uma hora perdida, um desconto para acalmar a cliente e, muitas vezes, uma cliente que não volta. Uma cliente fiel pode deixar centenas de reais por ano no seu salão. Perder uma só já custa muito mais do que este mapa.</p>
+<p style="margin:0">E um curso presencial de corte custa caro, ocupa dias da sua agenda e, na hora do atendimento, não está no seu bolso. O mapa está.</p>
 </div>
-</section>
-
-<section class="sec-bloom-rose">
-<div class="container reveal">
-<h2>Para quem é</h2>
-<div class="section-divider"><span class="line"></span><span class="dot"></span><span class="line right"></span></div>
-<div class="who">
-<div><div class="e">🎓</div><h4>Estudantes de cabeleireiro</h4><p>Estude a lógica de cada corte e chegue à sua prova prática com um plano.</p></div>
-<div><div class="e">✂️</div><h4>Cabeleireiros no salão</h4><p>Diga sim ao corte da moda que a cliente traz, mesmo que você quase nunca faça.</p></div>
-<div><div class="e">🏠</div><h4>Donos de salão</h4><p>Dê à sua equipe uma referência única para que cada corte siga o mesmo método.</p></div>
-</div>
-</div>
-</section>
-
-
-<section id="planos" class="sec-bloom-rose">
-<div class="container reveal">
-<h2>The Haircut Map</h2>
-<div class="section-divider"><span class="line"></span><span class="dot"></span><span class="line right"></span></div>
-<img src="images/bundle.jpg" alt="O Mapa do Corte de Cabelo - pacote completo" style="width:100%; height:auto; display:block; margin-bottom: 10px;">
-<div class="script-note-wrap"><span class="script-note">Corte com confiança<span class="heart">♡</span></span></div>
-<p style="text-align: center; font-family:'Inter',sans-serif; font-style: italic; font-weight:500; font-size: 16px; color: var(--primary); margin-bottom: 24px;">"A referência visual para conferir divisões, elevação e guia em segundos, durante o atendimento"</p>
 <div class="offer-box">
-<div class="tags-container"><span class="mini-tag">Divisões e elevação</span> <span class="mini-tag">Guia</span> <span class="mini-tag">Sequência passo a passo</span> <span class="mini-tag">2 bônus inclusos</span></div>
-<div class="price-old">Valor normal: R$ 281</div>
-<div class="price-label">Só hoje</div>
+<div class="price-label">Preço de lançamento de dezembro</div>
+<div class="price-old">De R$ 67</div>
 <div class="price-new">R$ 32</div>
-<p class="price-note">VOCÊ ECONOMIZA R$ 249 · PAGAMENTO ÚNICO</p><span class="percut">Menos de R$ 1 por corte: menos que um cafezinho</span>
+<p class="price-note">PAGAMENTO ÚNICO</p>
+<span class="percut">Ou seja: menos do que você cobra por um único corte. Paga uma vez e é seu para sempre, sem mensalidade.</span>
+<p class="price-deadline">Preço válido até 31 de dezembro. A partir de 1º de janeiro, o The Haircut Map passa a custar R$ 67.</p>
 </div>
-<div id="urgency-timer" class="urgency-box">
-<h3 class="urgency-title">Quantos cortes você está recusando porque não lembra a sequência certa?</h3>
-<p class="urgency-text">Este preço de lançamento está disponível por tempo limitado nesta visita.</p>
-<span class="urgency-subtext">A oferta termina em</span>
-<div class="urgency-timer-wrapper">
-<div class="time-box"><span id="minutes" class="time-number">15</span><span class="time-label">MINUTOS</span></div>
-<div class="time-box"><span id="seconds" class="time-number">00</span><span class="time-label">SEGUNDOS</span></div>
-</div>
-</div>
-<div class="digital-note" style="margin-top:18px;"><span class="digital-icon">📩</span><span><strong>Produto 100% digital.</strong> Você recebe no seu e-mail assim que o pagamento for aprovado. Nada é enviado pelo correio.</span></div>
-<a href="https://www.mentora.ao/produto/4ba99a45-6e68-494c-a4ef-c2ead0eb2d44" class="cta-button">Quero o The Haircut Map <span class="arrow">→</span></a>
-<div class="custom-trust-badges-container">
-<fieldset class="custom-payment-box">
-<legend> <svg stroke-linejoin="round" stroke-linecap="round" stroke-width="2" stroke="#8C7C89" fill="none" viewBox="0 0 24 24" height="14" width="14" xmlns="http://www.w3.org/2000/svg"><rect ry="2" rx="2" height="11" width="18" y="11" x="3"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg> Pagamento seguro garantido </legend>
-<div class="custom-payment-icons" style="flex-wrap: wrap; row-gap: 10px;">
-<div class="custom-visa">VISA</div>
-<div class="custom-cc-logo"><svg height="20" width="32" viewBox="0 0 32 20"><circle fill="#EB001B" r="10" cy="10" cx="11"></circle><circle opacity="0.9" fill="#F79E1B" r="10" cy="10" cx="21"></circle></svg> <span class="custom-cc-text">mastercard</span></div>
-<div class="custom-cc-logo"><span style="font:700 17px -apple-system,BlinkMacSystemFont,Inter,sans-serif;color:#111;border:1.5px solid #111;border-radius:6px;padding:3px 8px"> Pay</span></div>
-<div class="custom-cc-logo"><span style="font:600 17px Inter,sans-serif;color:#3c4043;border:1.5px solid #dadce0;border-radius:6px;padding:3px 8px"><b style="color:#4285F4">G</b> Pay</span></div>
-</div>
-</fieldset>
-<div class="custom-trust-box">
-<div class="icon-circle"><svg stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" stroke="#E3BE72" fill="none" viewBox="0 0 24 24" height="20" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M12 2l3.09 3.09L19.36 6l-.82 4.18L22 13.09l-3.27 2.55L18 20l-4.18-.82L10.73 22l-2.55-3.27L4 18l.82-4.18L2 10.91l3.27-2.55L6 4l4.18.82L13.09 2z"></path><path stroke="#E3BE72" d="M9 12l2 2 4-4"></path></svg></div>
-<div><h3>Checkout 100% seguro</h3><p>Seus dados e seu pagamento estão protegidos o tempo todo.</p></div>
-</div>
-</div>
-</div>
-</section>
-
-<section class="dark-section">
-<div class="container reveal">
-<span class="eyebrow center on-dark">Só hoje</span>
-<h2>2 bônus exclusivos</h2>
-<div class="section-divider on-dark"><span class="line"></span><span class="dot"></span><span class="line right"></span></div>
-<div class="bonus-card">
-<img src="images/bonus-fix.jpg" alt="Bônus 1 - Guia de correções" style="width:92px; height:92px; object-fit:cover; border-radius:14px; display:block; flex-shrink:0;" loading="lazy">
-<div class="bonus-card-text"><span class="bonus-tag">Bônus 1</span><h3>Guia de correções</h3><p>6 dos erros de corte mais comuns (bob desigual, buracos nas camadas, franja curta demais, um degrau pesado) e como corrigir cada um, passo a passo.</p>
-<div class="bonus-price"><span>Valor R$ 47</span> <strong>Grátis hoje</strong></div></div></div>
-
-<div class="bonus-card">
-<img src="images/bonus-phone.jpg" alt="Bônus 2 - Edição para celular" style="width:92px; height:92px; object-fit:cover; border-radius:14px; display:block; flex-shrink:0;" loading="lazy">
-<div class="bonus-card-text"><span class="bonus-tag">Bônus 2</span><h3>Edição para celular</h3><p>Cada página como imagem pronta para o celular, organizada por parte, para abrir qualquer corte na bancada em dois toques.</p>
-<div class="bonus-price"><span>Valor R$ 37</span> <strong>Grátis hoje</strong></div></div></div>
-
-<a style="margin-top: 20px;" href="https://www.mentora.ao/produto/4ba99a45-6e68-494c-a4ef-c2ead0eb2d44" class="cta-button">Quero o The Haircut Map <span class="arrow">→</span></a>
+<a href="https://www.mentora.ao/produto/4ba99a45-6e68-494c-a4ef-c2ead0eb2d44" class="cta-button" style="margin-top:18px">Quero o meu mapa por R$ 32 <span class="arrow">→</span></a>
+<p class="cta-micro">Acesso imediato no seu e-mail · Pagamento 100% seguro · Garantia de 30 dias</p>
 </div>
 </section>
 
@@ -1415,68 +1423,32 @@ body{margin:0;background:#FDF8F1}
   <g transform="translate(20,20) scale(0.95)" fill="none" stroke="#E3BE72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><line x1="20" y1="4" x2="8.12" y2="15.88"></line><line x1="14.47" y1="14.48" x2="20" y2="20"></line><line x1="8.12" y1="8.12" x2="12" y2="12"></line></g>
 </svg>
 <div class="guarantee-badge" style="padding-top: 46px;"><div>
-<h2 style="margin-bottom: 12px; font-size: 24px;">Garantia de 30 dias, risco zero</h2>
-<p style="font-size: 14.5px; color: var(--dark-gray); margin-bottom: 16px;">Se você sentir que o mapa não serve para o seu dia a dia, é só mandar um e-mail em até 30 dias e devolvemos o seu dinheiro.</p>
-<div style="background: var(--cream); padding: 11px 20px; border-radius: 10px; font-weight: 700; font-size: 13px; color: var(--primary);">Sem complicação. Sem condições escondidas.</div>
+<h2 style="margin-bottom: 12px; font-size: 24px;">Teste por 30 dias, com clientes de verdade.</h2>
+<p style="font-size: 14.5px; color: var(--dark-gray); margin-bottom: 16px;">Use o mapa nos seus atendimentos durante 30 dias. Se ele não deixar você mais seguro na hora de cortar, mande um e-mail e devolvemos 100% do valor. Sem perguntas e sem formulário complicado.</p>
+<div style="background: var(--cream); padding: 11px 20px; border-radius: 10px; font-weight: 700; font-size: 13px; color: var(--primary);">O risco é todo nosso.</div>
 </div></div>
 </div>
 </div>
 </section>
 
-<section class="sec-bloom-white">
-<div class="container reveal">
-<h2 style="text-align: center; font-size: 26px;">Tudo o que você recebe hoje</h2>
-<img src="images/bundle.jpg" alt="O Mapa do Corte de Cabelo - pacote completo" style="width:100%; max-width:380px; height:auto; display:block; margin: 14px auto 22px;">
-<div class="summary-list">
-<div style="font-weight: 700; border-bottom: 2px solid var(--border-soft); padding-bottom: 16px; margin-bottom: 12px; font-size: 14.5px;">The Haircut Map · 36 cortes e técnicas <span style="text-decoration: line-through; color: var(--muted);">R$ 197</span></div>
-<div style="color: var(--pink); font-weight: 800; margin: 10px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em;">2 bônus exclusivos inclusos</div>
-<ul>
-<li><span>Bônus 1 — Guia de correções</span> <span class="free-tag">Grátis</span></li>
-<li><span>Bônus 2 — Edição para celular</span> <span class="free-tag">Grátis</span></li>
-</ul>
-</div>
-<div style="text-align: center; background: var(--primary); border: 1px solid rgba(var(--secondary-rgb),0.55); padding: 26px 20px; border-radius: 20px; margin-bottom: 22px;">
-<div style="font-weight: 700; color: #C7B4C5; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.05em;">Valor total <span style="text-decoration: line-through;">R$ 281</span></div>
-<div style="font-weight: 600; color: var(--white); margin: 10px 0 4px; font-size: 14px;">Hoje você leva tudo por apenas</div>
-<div style="font-size: 44px; font-weight: 900; color: var(--secondary-light); font-family: 'Playfair Display', serif; line-height: 1;">R$ 32</div>
-<div style="font-size: 11.5px; font-weight: 700; margin-top: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: #C7B4C5;">Pagamento único · Sem mensalidades</div>
-</div>
-<a href="https://www.mentora.ao/produto/4ba99a45-6e68-494c-a4ef-c2ead0eb2d44" class="cta-button">Quero o pacote completo 🔥</a>
-<div class="trust-line">🔒 Pagamento 100% seguro <span class="dot">·</span> 🛡️ Garantia de 30 dias <span class="dot">·</span> 📩 Acesso imediato</div>
-</div>
-</section>
-
-<section class="dark-section">
-<div class="container reveal">
-<span class="eyebrow center on-dark">Passo a passo</span>
-<h2 style="color: var(--white);">Como você recebe o acesso</h2>
-<div class="section-divider on-dark"><span class="line"></span><span class="dot"></span><span class="line right"></span></div>
-<p style="text-align: center; color: #D8C5D6; font-size: 15px; font-weight: 500; margin: -14px 0 28px;">Abra, olhe o mapa e corte. Simples assim. Leva 3 minutos.</p>
-<div class="feature-card"><div class="feature-icon"><span class="step-num">1</span></div><div class="feature-text"><h4>Finalize sua compra</h4><p>O acesso é liberado automaticamente e chega por e-mail. Confira também a caixa de spam ou promoções.</p></div></div>
-<div class="feature-card"><div class="feature-icon"><span class="step-num">2</span></div><div class="feature-text"><h4>Baixe</h4><p>Salve no celular para consultar na hora, ou imprima se preferir.</p></div></div>
-<div class="feature-card"><div class="feature-icon"><span class="step-num">3</span></div><div class="feature-text"><h4>Use na sua próxima cliente</h4><p>Siga o mapa passo a passo e sinta a diferença na confiança desde o primeiro corte.</p></div></div>
-</div>
-</section>
-
+<!-- 10. FAQ E CTA FINAL -->
 <section class="sec-bloom-rose faq-section">
 <div class="container reveal">
 <span class="eyebrow center">Dúvidas comuns</span>
 <h2>Perguntas frequentes</h2>
 <div class="section-divider"><span class="line"></span><span class="dot"></span><span class="line right"></span></div>
-<div class="faq-item"><div class="faq-question">Como recebo o acesso depois de pagar?</div><div class="faq-answer"><div class="faq-answer-content">Assim que o pagamento for aprovado, você recebe o acesso no seu e-mail (o que informar no checkout). Pode começar no mesmo dia pelo celular ou computador. Se não encontrar, confira a caixa de spam ou promoções.</div></div></div>
-
-<div class="faq-item"><div class="faq-question">É mesmo um pagamento único?</div><div class="faq-answer"><div class="faq-answer-content">Sim. Você paga uma vez e recebe o material no seu e-mail. Sem assinaturas, sem cobranças escondidas.</div></div></div>
-
-<div class="faq-item"><div class="faq-question">Preciso ter experiência?</div><div class="faq-answer"><div class="faq-answer-content">Não. Os mapas mostram as divisões, a elevação e a sequência passo a passo, então você consegue seguir mesmo que seja a primeira vez com aquele corte. É uma referência visual, não substitui o treinamento prático.</div></div></div>
-
-<div class="faq-item"><div class="faq-question">Posso usar no celular ou tablet?</div><div class="faq-answer"><div class="faq-answer-content">Sim. Os arquivos chegam no seu e-mail e abrem no celular, computador e tablet. Você também recebe a Edição para celular e pode imprimir.</div></div></div>
-
-<div class="faq-item"><div class="faq-question">É um produto físico ou digital?</div><div class="faq-answer"><div class="faq-answer-content">É 100% digital. Nada é enviado pelo correio: tudo chega no seu e-mail após o pagamento.</div></div></div>
-
-<div class="faq-item"><div class="faq-question">E se não for para mim?</div><div class="faq-answer"><div class="faq-answer-content">Você tem garantia de 30 dias. Se não ficar satisfeita, mande um e-mail e devolvemos o seu dinheiro, sem complicação.</div></div></div>
-
-<div class="faq-item"><div class="faq-question">Quais cortes estão incluídos?</div><div class="faq-answer"><div class="faq-answer-content">Cortes curtos, médios e longos, além de técnicas: pixie, bixie, bob francês, bob graduado e invertido, lob, shag, wolf cut, hush cut, octopus cut, butterfly cut, camadas longas, cortes em V e em U, cortes para cacheados, point cutting, corte na navalha, elevação e cortes por formato de rosto.</div></div></div>
-
+<div class="faq-item"><div class="faq-question">Será que serve para mim?</div><div class="faq-answer"><div class="faq-answer-content">Serve se você já corta ou está aprendendo a cortar cabelo feminino com tesoura. Para estudantes, é um roteiro claro para treinar cada corte. Para quem já atende, é a consulta rápida para os cortes que você não faz toda semana. Para donos de salão, é um padrão para toda a equipe seguir. O mapa não ensina a segurar a tesoura do zero e não traz cortes masculinos de barbearia, como fade e degradê.</div></div></div>
+<div class="faq-item"><div class="faq-question">É fácil de usar? Eu não sou bom com tecnologia.</div><div class="faq-answer"><div class="faq-answer-content">Se você sabe abrir uma foto no celular, sabe usar o mapa. Você recebe um PDF e as imagens para celular. Salva uma vez na galeria e pronto. Cada corte cabe em uma página só, então não há nada para rolar, assistir ou procurar.</div></div></div>
+<div class="faq-item"><div class="faq-question">A compra é segura?</div><div class="faq-answer"><div class="faq-answer-content">Sim. O pagamento é processado pela Mentora, plataforma de venda de produtos digitais. Os dados do seu cartão não passam por nós. As formas de pagamento disponíveis aparecem no checkout, e você ainda tem 30 dias de garantia com devolução de 100% do valor.</div></div></div>
+<div class="faq-item"><div class="faq-question">Eu já tenho anos de experiência. Vale a pena?</div><div class="faq-answer"><div class="faq-answer-content">Vale justamente por isso. Quem tem experiência domina os cortes do dia a dia. O mapa cobre os cortes que você faz pouco e os que acabaram de virar moda, como Wolf cut, Butterfly e Octopus. É a sua rede de segurança para dizer "sim" a qualquer pedido.</div></div></div>
+<div class="faq-item"><div class="faq-question">Dá para consultar durante o atendimento sem parecer amador?</div><div class="faq-answer"><div class="faq-answer-content">Dá. Você abre a imagem no celular, confere o passo em 2 segundos e volta a cortar. Para a cliente, parece que você conferiu uma referência, como qualquer profissional cuidadoso faz.</div></div></div>
+<div class="faq-item"><div class="faq-question">Como recebo o acesso?</div><div class="faq-answer"><div class="faq-answer-content">Na hora. Assim que o pagamento é aprovado, o link chega no seu e-mail. Se não aparecer, confira a caixa de spam e a aba Promoções.</div></div></div>
+<div class="faq-item"><div class="faq-question">É mensalidade?</div><div class="faq-answer"><div class="faq-answer-content">Não. Você paga R$ 32 uma única vez e o mapa é seu para sempre.</div></div></div>
+<div class="faq-item"><div class="faq-question">É um livro físico?</div><div class="faq-answer"><div class="faq-answer-content">Não, é digital. Você usa no celular ou no tablet, e pode imprimir as páginas para deixar na bancada, se preferir.</div></div></div>
+<div class="faq-item"><div class="faq-question">Quais cortes estão incluídos?</div><div class="faq-answer"><div class="faq-answer-content">36 cortes e técnicas, em 4 partes: 10 cortes curtos (Pixie, Bixie, Bobs), 10 médios (Lob, Shag, Wolf cut, Hush cut, Octopus), 8 longos (Butterfly, Corte em V e em U, Camadas sereia) e 8 técnicas (point cutting, slide cutting, navalha, cacheados a seco e mais). A lista completa está logo acima.</div></div></div>
+<div class="faq-item"><div class="faq-question">E se eu não gostar?</div><div class="faq-answer"><div class="faq-answer-content">Você tem 30 dias para testar. Se não fizer diferença no seu atendimento, mande um e-mail e devolvemos 100% do seu dinheiro. Simples assim.</div></div></div>
+<a href="https://www.mentora.ao/produto/4ba99a45-6e68-494c-a4ef-c2ead0eb2d44" class="cta-button" style="margin-top:24px">Quero parar de travar na frente da cliente <span class="arrow">→</span></a>
+<p class="cta-micro">Acesso imediato · Pagamento único · Garantia de 30 dias</p>
 </div>
 </section>
 
@@ -1487,7 +1459,7 @@ body{margin:0;background:#FDF8F1}
 <p>Produto digital com acesso imediato após o pagamento. Entrega por e-mail. Este site não faz parte do Facebook nem da Meta Platforms, Inc.</p>
 </div>
 </footer>
-<div class="sticky-cta" id="sticky"><span>De <s>R$ 281</s> · Por R$ 32</span><a href="https://www.mentora.ao/produto/4ba99a45-6e68-494c-a4ef-c2ead0eb2d44">Quero agora →</a></div>
+<div class="sticky-cta" id="sticky"><span>Lançamento</span><a href="https://www.mentora.ao/produto/4ba99a45-6e68-494c-a4ef-c2ead0eb2d44">Quero os 36 cortes — R$ 32</a></div>
 </div>
 
 <script>
@@ -1502,18 +1474,7 @@ document.addEventListener('DOMContentLoaded', function() {
   var io = new IntersectionObserver(function(es) { es.forEach(function(e) { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } }); }, { threshold: 0.12 });
   document.querySelectorAll('#landing-mapa-visual .reveal').forEach(function(el) { io.observe(el); });
 });
-(function() { var el = document.getElementById('fecha-oferta'); if (!el) return;
-  el.textContent = new Date().toLocaleDateString('pt-BR', { month: 'long', day: 'numeric', year: 'numeric' }); })();
-(function() { var root = document.getElementById('urgency-timer'); if (!root) return; var t = 15 * 60;
-  function tick() { var m = Math.floor(t / 60), s = t % 60; root.querySelector('#minutes').textContent = String(m).padStart(2, '0');
-    root.querySelector('#seconds').textContent = String(s).padStart(2, '0'); if (t > 0) t--; }
-  tick(); setInterval(tick, 1000); })();
 (function(){var st=document.getElementById('sticky'),h=document.querySelector('#landing-mapa-visual .hero');if(!st||!h)return;
 window.addEventListener('scroll',function(){st.classList.toggle('on',window.scrollY>h.offsetHeight*0.9);},{passive:true});})();
 </script>
-<!-- 1 dic 2026 · cartel de salida (como el pre-downsell de Impultienda): «atrás» → kit a R$ 47 por 30 min → checkout. -->
-<!-- pop-up de saída (R$ 47) desativado: o checkout Mentora cobra só o preço principal -->
-<!-- PT-BR: preços fixos em reais (R$ 32); o script de preço por país em USD foi retirado. -->
-
-
 </body></html>
