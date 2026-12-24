@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><title>O Mapa do Corte de Cabelo</title>
+<meta name="theme-color" content="#7A1E3A"><link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mapa do Corte">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font:16px/1.45 -apple-system,system-ui,Segoe UI,Roboto,sans-serif;background:#FBF6EF;color:#22161c}
+header{background:#7A1E3A;color:#fff;padding:calc(18px + env(safe-area-inset-top)) 18px 16px;text-align:center}
+h1{font:900 26px/1.1 'Playfair Display',Georgia,serif;color:#F0CE7A}
+header p{font-size:14px;color:#f6dfe6;margin-top:6px}
+.tip{margin:14px;background:#fff;border:1px solid #ead8d0;border-radius:14px;padding:12px 14px;font-size:14.5px;display:flex;gap:10px;align-items:flex-start}
+.tip b{color:#7A1E3A}.tip button{margin-left:auto;border:0;background:none;font-size:20px;color:#999;min-width:32px}
+nav{position:sticky;top:0;z-index:5;background:#FBF6EF;display:flex;gap:8px;overflow-x:auto;padding:10px 14px;border-bottom:1px solid #ead8d0}
+nav a{flex:none;text-decoration:none;color:#7A1E3A;border:1.5px solid #7A1E3A;border-radius:22px;padding:9px 16px;font-weight:700;font-size:14.5px}
+h2{font:900 22px 'Playfair Display',Georgia,serif;color:#7A1E3A;margin:22px 14px 10px;scroll-margin-top:64px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;padding:0 14px}
+.g button{border:0;background:#fff;border-radius:14px;overflow:hidden;text-align:left;box-shadow:0 2px 8px rgba(59,27,57,.12);font:inherit;color:inherit;cursor:pointer}
+.g img{width:100%;aspect-ratio:300/267;object-fit:cover;display:block;background:#eee}
+.g span{display:flex;gap:8px;align-items:center;padding:10px;font-weight:700;font-size:15px;line-height:1.2}
+.g i{font-style:normal;flex:none;width:28px;height:28px;border-radius:50%;background:#7A1E3A;color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center}
+footer{text-align:center;color:#8c7c89;font-size:13px;padding:30px 14px calc(30px + env(safe-area-inset-bottom))}
+#v{position:fixed;inset:0;background:#111;z-index:20;display:none;flex-direction:column}
+#v.on{display:flex}
+#vb{display:flex;align-items:center;gap:8px;padding:calc(8px + env(safe-area-inset-top)) 10px 8px;background:#7A1E3A;color:#fff}
+#vb button{border:0;background:rgba(255,255,255,.16);color:#fff;font-size:16px;font-weight:700;border-radius:10px;min-height:44px;min-width:44px;padding:0 14px}
+#vt{flex:1;font-weight:700;font-size:15px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#vs{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;display:flex;align-items:flex-start;justify-content:center;touch-action:pan-x pan-y pinch-zoom}
+#vi{width:100%;max-width:900px;height:auto;display:block}
+#vh{color:#ccc;font-size:12.5px;text-align:center;padding:6px 0 calc(8px + env(safe-area-inset-bottom))}
+</style></head><body>
+<header><h1>O Mapa do Corte de Cabelo</h1><p>36 cortes e técnicas · toque num corte para abrir</p></header>
+<div class="tip" id="tip"><div>📲 <b>Deixe o mapa no seu celular:</b><br>
+<b>iPhone:</b> toque em <b>Compartilhar</b> (quadrado com seta) → <b>Adicionar à Tela de Início</b>.<br>
+<b>Android:</b> toque nos <b>3 pontinhos</b> → <b>Adicionar à tela inicial</b>.</div><button id="tx" aria-label="Fechar">×</button></div>
+<nav><a href="#p1">Curtos</a><a href="#p2">Médios</a><a href="#p3">Longos</a><a href="#p4">Técnicas</a></nav>
+<main id="m"></main>
+<footer>O Mapa do Corte de Cabelo · uso pessoal do comprador</footer>
+<div id="v" role="dialog" aria-modal="true"><div id="vb"><button id="vc" aria-label="Voltar">✕</button><button id="vp" aria-label="Anterior">‹</button>
+<div id="vt"></div><button id="vn" aria-label="Próximo">›</button></div>
+<div id="vs"><img id="vi" alt=""></div><div id="vh">Use dois dedos para dar zoom · ‹ › para trocar de corte</div></div>
+<script>
+{const D=[{"k": "01", "n": "Pixie clássico", "p": 1, "c": "Cortes curtos"}, {"k": "02", "n": "Pixie suave (alongado)", "p": 1, "c": "Cortes curtos"}, {"k": "03", "n": "Bixie", "p": 1, "c": "Cortes curtos"}, {"k": "04", "n": "Micro bob", "p": 1, "c": "Cortes curtos"}, {"k": "05", "n": "Bob francês", "p": 1, "c": "Cortes curtos"}, {"k": "06", "n": "Chanel reto", "p": 1, "c": "Cortes curtos"}, {"k": "07", "n": "Chanel de bico", "p": 1, "c": "Cortes curtos"}, {"k": "08", "n": "Bob texturizado", "p": 1, "c": "Cortes curtos"}, {"k": "09", "n": "Pixie cacheado", "p": 1, "c": "Cortes curtos"}, {"k": "10", "n": "Chanel cacheado", "p": 1, "c": "Cortes curtos"}, {"k": "11", "n": "Long bob estruturado", "p": 2, "c": "Cortes médios"}, {"k": "12", "n": "Long bob repicado", "p": 2, "c": "Cortes médios"}, {"k": "13", "n": "Long bob com franja cortina", "p": 2, "c": "Cortes médios"}, {"k": "14", "n": "Melena boho", "p": 2, "c": "Cortes médios"}, {"k": "15", "n": "Médio com franja Birkin", "p": 2, "c": "Cortes médios"}, {"k": "16", "n": "Shag moderno", "p": 2, "c": "Cortes médios"}, {"k": "17", "n": "Wolf cut", "p": 2, "c": "Cortes médios"}, {"k": "18", "n": "Octopus", "p": 2, "c": "Cortes médios"}, {"k": "19", "n": "Camadas na altura dos ombros", "p": 2, "c": "Cortes médios"}, {"k": "20", "n": "Shag cacheado", "p": 2, "c": "Cortes médios"}, {"k": "21", "n": "Camadas fluidas longas", "p": 3, "c": "Cortes longos"}, {"k": "22", "n": "Corte borboleta", "p": 3, "c": "Cortes longos"}, {"k": "23", "n": "Longo com franja cortina", "p": 3, "c": "Cortes longos"}, {"k": "24", "n": "Camadas com escova anos 90", "p": 3, "c": "Cortes longos"}, {"k": "25", "n": "Camadas que emolduram o rosto", "p": 3, "c": "Cortes longos"}, {"k": "26", "n": "Corte em V", "p": 3, "c": "Cortes longos"}, {"k": "27", "n": "Corte em U", "p": 3, "c": "Cortes longos"}, {"k": "28", "n": "Longo cacheado em camadas", "p": 3, "c": "Cortes longos"}, {"k": "29", "n": "Corte picotado", "p": 4, "c": "Técnicas"}, {"k": "30", "n": "Desfiado deslizante", "p": 4, "c": "Técnicas"}, {"k": "31", "n": "Corte na navalha", "p": 4, "c": "Técnicas"}, {"k": "32", "n": "Tesoura de desbaste", "p": 4, "c": "Técnicas"}, {"k": "33", "n": "Corte a seco para cachos e crespos", "p": 4, "c": "Técnicas"}, {"k": "34", "n": "Base reta", "p": 4, "c": "Técnicas"}, {"k": "35", "n": "Elevação e sobredireção", "p": 4, "c": "Técnicas"}, {"k": "36", "n": "Visagismo: corte por formato de rosto", "p": 4, "c": "Técnicas"}];
+const T={1:'Cortes curtos',2:'Cortes médios',3:'Cortes longos',4:'Técnicas'};
+const m=document.getElementById('m');
+m.innerHTML=[1,2,3,4].map(p=>`<h2 id="p${p}">${T[p]}</h2><div class="g">`+D.filter(d=>d.p===p).map(d=>`<button data-k="${d.k}"><img loading="lazy" src="t/${d.k}.jpg" alt=""><span><i>${d.k}</i>${d.n}</span></button>`).join('')+'</div>').join('');
+const v=document.getElementById('v'),vi=document.getElementById('vi'),vt=document.getElementById('vt'),vs=document.getElementById('vs');
+let cur=0;
+function show(i){cur=(i+D.length)%D.length;const d=D[cur];vi.src='p/'+d.k+'.jpg';vi.alt=d.n;vt.textContent=d.k+' · '+d.n;vs.scrollTo(0,0);v.classList.add('on');document.body.style.overflow='hidden';try{history.replaceState(null,'','#c'+d.k)}catch(e){}}
+function close(){v.classList.remove('on');document.body.style.overflow='';try{history.replaceState(null,'',location.pathname)}catch(e){}}
+m.addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b)show(D.findIndex(d=>d.k===b.dataset.k))});
+document.getElementById('vc').onclick=close;document.getElementById('vp').onclick=()=>show(cur-1);document.getElementById('vn').onclick=()=>show(cur+1);
+addEventListener('keydown',e=>{if(!v.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+const tip=document.getElementById('tip');try{if(localStorage.getItem('mapaTip')||matchMedia('(display-mode: standalone)').matches||navigator.standalone)tip.remove()}catch(e){}
+document.getElementById('tx').onclick=()=>{tip.remove();try{localStorage.setItem('mapaTip','1')}catch(e){}};
+const h=location.hash.match(/^#c(\d\d)$/);if(h){const i=D.findIndex(d=>d.k===h[1]);if(i>=0)show(i)}
+}
+</script></body></html>
